@@ -1,0 +1,4 @@
+// Minimal ESP-IDF definitions for the single-threaded host-side pool test.
+#pragma once
+typedef int esp_err_t;
+enum { ESP_OK=0, ESP_ERR_NO_MEM=0x101, ESP_ERR_INVALID_STATE=0x103 };

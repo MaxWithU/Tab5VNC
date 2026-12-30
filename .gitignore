@@ -1,0 +1,14 @@
+build/
+managed_components/
+sdkconfig*
+!sdkconfig.defaults
+*.log
+*.pyc
+__pycache__/
+.DS_Store
+private/
+main/local.h
+main/pairing.h
+main/ax_target.h
+third_party/ax900/components/ax900/firmware/*.bin
+third_party/ax900/components/ax900/firmware/aic_userconfig_8800d80.txt

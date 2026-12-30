@@ -1,0 +1,14 @@
+# Optional USB/video switches referenced during registry resolution but absent
+# from the pinned esp_hosted and esp_video components. Use SDIO on Tab5.
+config ESP_HOSTED_HOST_USB_CDC_ACM_MANIFEST
+    bool
+    default n
+config ESP_HOSTED_HOST_USB_CHERRYUSB_MANIFEST
+    bool
+    default n
+config ESP_HOSTED_HOST_USB_RNDIS_MANIFEST
+    bool
+    default n
+config ESP_VIDEO_USE_CUSTOMIZED_ESP_H264_VERSION
+    bool
+    default n
